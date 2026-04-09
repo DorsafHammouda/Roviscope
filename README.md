@@ -3,7 +3,7 @@
 
 This project presents an end-to-end autonomous robotic system for internal pipeline inspection. The system integrates embedded hardware, real-time sensing, and post-processing software to detect structural deformation and reconstruct pipe geometry in 3D.
 
-The rover operates in confined, GPS-denied environments using LiDAR and ultrasonic sensing for navigation and obstacle avoidance. Collected data is stored and later processed in Python to generate interactive visualizations, geometric reconstructions, and deformation analysis.
+The rover operates in pipes using LiDAR and ultrasonic sensing for navigation and obstacle avoidance. Collected data is stored and later processed in Python to generate interactive visualizations, geometric reconstructions, and deformation analysis.
 
 # System Components
 # Embedded Rover System
